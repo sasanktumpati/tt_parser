@@ -1,0 +1,64 @@
+[
+    {
+        "code": "BITS F225",
+        "name": "ENVIRONMENTAL STUDIES",
+        "components": {
+            "Lecture": "L1"
+        }
+    },
+    {
+        "code": "ECON F211",
+        "name": "PRINCIPLES OF ECONOMICS",
+        "components": {
+            "Lecture": "L1",
+            "Tutorial": "T10"
+        }
+    },
+    {
+        "code": "EEE F241",
+        "name": "MICROPROC & INTERFACING",
+        "components": {
+            "Laboratory": "P13",
+            "Tutorial": "T7",
+            "Lecture": "L2"
+        }
+    },
+    {
+        "code": "EEE F242",
+        "name": "CONTROL SYSTEMS",
+        "components": {
+            "Lecture": "L1",
+            "Tutorial": "T6"
+        }
+    },
+    {
+        "code": "EEE F243",
+        "name": "SIGNALS & SYSTEMS",
+        "components": {
+            "Lecture": "L1",
+            "Tutorial": "T1"
+        }
+    },
+    {
+        "code": "EEE F244",
+        "name": "MICROELECTRONIC CIRCUITS",
+        "components": {
+            "Lecture": "L1",
+            "Tutorial": "T3"
+        }
+    },
+    {
+        "code": "HSS F236",
+        "name": "SYMBOLIC LOGIC",
+        "components": {
+            "Lecture": "L1"
+        }
+    },
+    {
+        "code": "HSS F343",
+        "name": "PROFESSIONAL ETHICS",
+        "components": {
+            "Lecture": "L1"
+        }
+    }
+]
